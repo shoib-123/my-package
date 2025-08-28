@@ -1,0 +1,16 @@
+{
+  "name": "my-utils",
+  "version": "1.0.0",
+  "description": "Simple utility package to add 1 to a number",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "keywords": [
+    "add",
+    "math",
+    "utils"
+  ],
+  "author": "",
+  "license": "ISC"
+}
